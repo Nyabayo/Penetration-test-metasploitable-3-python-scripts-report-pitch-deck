@@ -1,0 +1,125 @@
+[2026-05-28 05:41:20] Starting Nmap 7.94SVN ( https://nmap.org ) at 2026-05-28 05:41 UTC
+[2026-05-28 05:41:20] NSE: Loaded 156 scripts for scanning.
+[2026-05-28 05:41:20] NSE: Script Pre-scanning.
+[2026-05-28 05:41:20] Initiating NSE at 05:41
+[2026-05-28 05:41:20] Completed NSE at 05:41, 0.00s elapsed
+[2026-05-28 05:41:20] Initiating NSE at 05:41
+[2026-05-28 05:41:20] Completed NSE at 05:41, 0.00s elapsed
+[2026-05-28 05:41:20] Initiating NSE at 05:41
+[2026-05-28 05:41:20] Completed NSE at 05:41, 0.00s elapsed
+[2026-05-28 05:41:20] Initiating Ping Scan at 05:41
+[2026-05-28 05:41:20] Scanning 10.0.5.3 [2 ports]
+[2026-05-28 05:41:20] Completed Ping Scan at 05:41, 0.01s elapsed (1 total hosts)
+[2026-05-28 05:41:20] Initiating Parallel DNS resolution of 1 host. at 05:41
+[2026-05-28 05:41:27] Completed Parallel DNS resolution of 1 host. at 05:41, 6.66s elapsed
+[2026-05-28 05:41:27] Initiating Connect Scan at 05:41
+[2026-05-28 05:41:27] Scanning 10.0.5.3 [65535 ports]
+[2026-05-28 05:41:27] Discovered open port 3306/tcp on 10.0.5.3
+[2026-05-28 05:41:27] Discovered open port 445/tcp on 10.0.5.3
+[2026-05-28 05:41:28] Discovered open port 22/tcp on 10.0.5.3
+[2026-05-28 05:41:28] Discovered open port 8080/tcp on 10.0.5.3
+[2026-05-28 05:41:28] Discovered open port 21/tcp on 10.0.5.3
+[2026-05-28 05:41:28] Discovered open port 80/tcp on 10.0.5.3
+[2026-05-28 05:41:38] Discovered open port 6697/tcp on 10.0.5.3
+[2026-05-28 05:41:57] Connect Scan Timing: About 22.56% done; ETC: 05:43 (0:01:46 remaining)
+[2026-05-28 05:42:04] Discovered open port 3500/tcp on 10.0.5.3
+[2026-05-28 05:42:28] Connect Scan Timing: About 54.01% done; ETC: 05:43 (0:00:52 remaining)
+[2026-05-28 05:43:05] Discovered open port 631/tcp on 10.0.5.3
+[2026-05-28 05:43:08] Completed Connect Scan at 05:43, 101.37s elapsed (65535 total ports)
+[2026-05-28 05:43:10] Initiating Service scan at 05:43
+[2026-05-28 05:43:16] Scanning 9 services on 10.0.5.3
+[2026-05-28 05:43:16] Completed Service scan at 05:43, 6.52s elapsed (9 services on 1 host)
+[2026-05-28 05:43:16] NSE: Script scanning 10.0.5.3.
+[2026-05-28 05:43:16] Initiating NSE at 05:43
+[2026-05-28 05:43:58] Completed NSE at 05:43, 41.13s elapsed
+[2026-05-28 05:43:58] Initiating NSE at 05:43
+[2026-05-28 05:43:59] Completed NSE at 05:43, 1.39s elapsed
+[2026-05-28 05:43:59] Initiating NSE at 05:43
+[2026-05-28 05:43:59] Completed NSE at 05:43, 0.02s elapsed
+[2026-05-28 05:43:59] Nmap scan report for 10.0.5.3
+[2026-05-28 05:43:59] Host is up (0.027s latency).
+[2026-05-28 05:43:59] Not shown: 65524 filtered tcp ports (no-response)
+[2026-05-28 05:43:59] PORT     STATE  SERVICE     VERSION
+[2026-05-28 05:43:59] 21/tcp   open   ftp         ProFTPD 1.3.5
+[2026-05-28 05:43:59] 22/tcp   open   ssh         OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13 (Ubuntu Linux; protocol 2.0)
+[2026-05-28 05:43:59] | ssh-hostkey: 
+[2026-05-28 05:43:59] |   1024 2b:2e:1f:a4:54:26:87:76:12:26:59:58:0d:da:3b:04 (DSA)
+[2026-05-28 05:43:59] |   2048 c9:ac:70:ef:f8:de:8b:a3:a3:44:ab:3d:32:0a:5c:6a (RSA)
+[2026-05-28 05:43:59] |   256 c0:49:cc:18:7b:27:a4:07:0d:2a:0d:bb:42:4c:36:17 (ECDSA)
+[2026-05-28 05:43:59] |_  256 a0:76:f3:76:f8:f0:70:4d:09:ca:e1:10:fd:a9:cc:0a (ED25519)
+[2026-05-28 05:43:59] 80/tcp   open   http        Apache httpd 2.4.7
+[2026-05-28 05:43:59] | http-ls: Volume /
+[2026-05-28 05:43:59] | SIZE  TIME              FILENAME
+[2026-05-28 05:43:59] | -     2020-10-29 19:37  chat/
+[2026-05-28 05:43:59] | -     2011-07-27 20:17  drupal/
+[2026-05-28 05:43:59] | 1.7K  2020-10-29 19:37  payroll_app.php
+[2026-05-28 05:43:59] | -     2013-04-08 12:06  phpmyadmin/
+[2026-05-28 05:43:59] |_
+[2026-05-28 05:43:59] |_http-title: Index of /
+[2026-05-28 05:43:59] |_http-server-header: Apache/2.4.7 (Ubuntu)
+[2026-05-28 05:43:59] | http-methods: 
+[2026-05-28 05:43:59] |_  Supported Methods: OPTIONS GET HEAD POST
+[2026-05-28 05:43:59] 445/tcp  open   netbios-ssn Samba smbd 4.3.11-Ubuntu (workgroup: WORKGROUP)
+[2026-05-28 05:43:59] 631/tcp  open   ipp         CUPS 1.7
+[2026-05-28 05:43:59] |_http-title: Home - CUPS 1.7.2
+[2026-05-28 05:43:59] | http-robots.txt: 1 disallowed entry 
+[2026-05-28 05:43:59] |_/
+[2026-05-28 05:43:59] |_http-server-header: CUPS/1.7 IPP/2.1
+[2026-05-28 05:43:59] | http-methods: 
+[2026-05-28 05:43:59] |   Supported Methods: GET HEAD OPTIONS POST PUT
+[2026-05-28 05:43:59] |_  Potentially risky methods: PUT
+[2026-05-28 05:43:59] 3000/tcp closed ppp
+[2026-05-28 05:43:59] 3306/tcp open   mysql       MySQL (unauthorized)
+[2026-05-28 05:43:59] 3500/tcp open   http        WEBrick httpd 1.3.1 (Ruby 2.3.8 (2018-10-18))
+[2026-05-28 05:43:59] | http-methods: 
+[2026-05-28 05:43:59] |_  Supported Methods: GET HEAD POST OPTIONS
+[2026-05-28 05:43:59] | http-robots.txt: 1 disallowed entry 
+[2026-05-28 05:43:59] |_/
+[2026-05-28 05:43:59] |_http-server-header: WEBrick/1.3.1 (Ruby/2.3.8/2018-10-18)
+[2026-05-28 05:43:59] |_http-favicon: Unknown favicon MD5: D41D8CD98F00B204E9800998ECF8427E
+[2026-05-28 05:43:59] |_http-title: Ruby on Rails: Welcome aboard
+[2026-05-28 05:43:59] 6697/tcp open   irc         UnrealIRCd
+[2026-05-28 05:43:59] | irc-info: 
+[2026-05-28 05:43:59] |   users: 1
+[2026-05-28 05:43:59] |   servers: 1
+[2026-05-28 05:43:59] |   lusers: 1
+[2026-05-28 05:43:59] |   lservers: 0
+[2026-05-28 05:43:59] |_  server: irc.TestIRC.net
+[2026-05-28 05:43:59] 8080/tcp open   http        Jetty 8.1.7.v20120910
+[2026-05-28 05:43:59] |_http-favicon: Unknown favicon MD5: ED7D5C39C69262F4BA95418D4F909B10
+[2026-05-28 05:43:59] |_http-title: Error 404 - Not Found
+[2026-05-28 05:43:59] |_http-server-header: Jetty(8.1.7.v20120910)
+[2026-05-28 05:43:59] 8181/tcp closed intermapper
+[2026-05-28 05:43:59] Service Info: Hosts: 127.0.0.1, METASPLOITABLE3-UB1404, irc.TestIRC.net; OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+[2026-05-28 05:43:59] 
+[2026-05-28 05:43:59] Host script results:
+[2026-05-28 05:43:59] | smb-security-mode: 
+[2026-05-28 05:43:59] |   account_used: guest
+[2026-05-28 05:43:59] |   authentication_level: user
+[2026-05-28 05:43:59] |   challenge_response: supported
+[2026-05-28 05:43:59] |_  message_signing: disabled (dangerous, but default)
+[2026-05-28 05:43:59] |_clock-skew: mean: 56s, deviation: 1s, median: 55s
+[2026-05-28 05:43:59] | smb2-time: 
+[2026-05-28 05:43:59] |   date: 2026-05-28T05:44:18
+[2026-05-28 05:43:59] |_  start_date: N/A
+[2026-05-28 05:43:59] | smb2-security-mode: 
+[2026-05-28 05:43:59] |   3:1:1: 
+[2026-05-28 05:43:59] |_    Message signing enabled but not required
+[2026-05-28 05:43:59] | smb-os-discovery: 
+[2026-05-28 05:43:59] |   OS: Windows 6.1 (Samba 4.3.11-Ubuntu)
+[2026-05-28 05:43:59] |   Computer name: metasploitable3-ub1404
+[2026-05-28 05:43:59] |   NetBIOS computer name: METASPLOITABLE3-UB1404\x00
+[2026-05-28 05:43:59] |   Domain name: \x00
+[2026-05-28 05:43:59] |   FQDN: metasploitable3-ub1404
+[2026-05-28 05:43:59] |_  System time: 2026-05-28T05:44:15+00:00
+[2026-05-28 05:43:59] 
+[2026-05-28 05:43:59] NSE: Script Post-scanning.
+[2026-05-28 05:43:59] Initiating NSE at 05:43
+[2026-05-28 05:43:59] Completed NSE at 05:43, 0.01s elapsed
+[2026-05-28 05:43:59] Initiating NSE at 05:43
+[2026-05-28 05:43:59] Completed NSE at 05:43, 0.00s elapsed
+[2026-05-28 05:43:59] Initiating NSE at 05:43
+[2026-05-28 05:43:59] Completed NSE at 05:43, 0.01s elapsed
+[2026-05-28 05:43:59] Read data files from: /usr/bin/../share/nmap
+[2026-05-28 05:43:59] Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+[2026-05-28 05:43:59] Nmap done: 1 IP address (1 host up) scanned in 159.48 seconds
